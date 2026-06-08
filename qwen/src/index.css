@@ -1,0 +1,8 @@
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+body {
+  margin: 0;
+  background: #f6f8fa;
+}
